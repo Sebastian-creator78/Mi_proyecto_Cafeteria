@@ -9,8 +9,11 @@ Aplicación de escritorio desarrollada en Python con interfaz gráfica moderna (
 • 🛒 Selector Modular de Productos: Ventana modal independiente (SelectorProductosModal en modales.py) conectada a un catálogo de precios predefinido con cálculo automático de importes.
 
 • 🚦 Clasificación de Fidelidad de Clientes (Semáforo): Categorización automática según la recurrencia de compra:
+	
 	• 🟢 Cliente Frecuente (VIP): 5 o más pedidos registrados.
+	
 	• 🟡 Cliente Regular: Entre 2 y 4 pedidos.
+	
 	• 🔴 Cliente Nuevo / Esporádico: 1 pedido.
 
 • ⏱️ Validación Lógica y Control de Entregas: Comprobación automática de integridad de fechas (evita registrar entregas anteriores a la fecha de pedido) y cálculo de días de demora.
