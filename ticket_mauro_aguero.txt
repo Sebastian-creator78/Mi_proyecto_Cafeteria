@@ -1,0 +1,15 @@
+========================================
+       ☕ CAFETERÍA EXPRESS ☕       
+        COMPROBANTE DE PEDIDO        
+========================================
+Fecha emisión: 04/08/2026 16:26
+Cliente: mauro aguero
+Fecha Pedido: 04/08/2026
+Fecha Entrega: 06/08/2026
+Total del Pedido: 48.00 €
+----------------------------------------
+DETALLE DE PRODUCTOS (ÚLTIMO PEDIDO):
+ - 6x Café Excelsa - 1/2 Kg
+========================================
+    ¡Gracias por su preferencia!    
+========================================
